@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giorgos Taousanis - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+            padding: 40px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 3px solid #2563eb;
+        }
+
+        .header h1 {
+            font-size: 36px;
+            color: #1e40af;
+            margin-bottom: 8px;
+        }
+
+        .header .title {
+            font-size: 18px;
+            color: #4b5563;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        .contact-info a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 22px;
+            color: #1e40af;
+            font-weight: 700;
+            margin-bottom: 15px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e5e7eb;
+        }
+
+        .summary {
+            font-size: 15px;
+            line-height: 1.7;
+            color: #4b5563;
+            margin-bottom: 10px;
+        }
+
+        .experience-item, .education-item, .project-item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .item-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: #1f2937;
+        }
+
+        .item-company {
+            font-size: 16px;
+            color: #2563eb;
+            font-weight: 600;
+        }
+
+        .item-date {
+            font-size: 14px;
+            color: #6b7280;
+            font-style: italic;
+        }
+
+        .item-location {
+            font-size: 14px;
+            color: #6b7280;
+            margin-bottom: 8px;
+        }
+
+        .item-description {
+            font-size: 14px;
+            color: #4b5563;
+            margin-bottom: 8px;
+            line-height: 1.6;
+        }
+
+        .item-list {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .item-list li {
+            padding-left: 20px;
+            position: relative;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #4b5563;
+        }
+
+        .item-list li:before {
+            content: "•";
+            color: #2563eb;
+            font-weight: bold;
+            position: absolute;
+            left: 5px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .skill-category {
+            background: #f9fafb;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+
+        .skill-category h3 {
+            font-size: 16px;
+            color: #1e40af;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .skill-tag {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .certifications {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+
+        .cert-item {
+            background: #f9fafb;
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .cert-name {
+            font-weight: 600;
+            color: #1f2937;
+            font-size: 14px;
+        }
+
+        .cert-issuer {
+            color: #6b7280;
+            font-size: 13px;
+        }
+
+        @media print {
+            body {
+                padding: 20px;
+            }
+
+            .header {
+                margin-bottom: 20px;
+            }
+
+            .section {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Giorgos Taousanis</h1>
+        <div class="title">Full Stack Web Developer & Digital Solutions Architect</div>
+        <div class="contact-info">
+            <span>📧 taousanis98@gmail.com</span>
+            <span>📍 Thessaloniki, Greece</span>
+            <a href="https://github.com/gtaou98" target="_blank">🔗 GitHub</a>
+            <a href="https://www.linkedin.com/in/georgios-taousanis-368148295/" target="_blank">🔗 LinkedIn</a>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="summary">
+            Passionate Full Stack Web Developer with 5+ years of experience building modern, scalable web applications.
+            Specialized in React, TypeScript, and cloud technologies with a proven track record of delivering 50+ successful projects.
+            Strong focus on clean code architecture, user experience, and performance optimization. Committed to staying current
+            with industry trends and best practices while delivering high-quality solutions that exceed client expectations.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Frontend Development</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">React</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Vue.js</span>
+                    <span class="skill-tag">Next.js</span>
+                    <span class="skill-tag">Tailwind CSS</span>
+                    <span class="skill-tag">HTML5/CSS3</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Backend Development</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Express</span>
+                    <span class="skill-tag">PostgreSQL</span>
+                    <span class="skill-tag">MongoDB</span>
+                    <span class="skill-tag">REST APIs</span>
+                    <span class="skill-tag">GraphQL</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & DevOps</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">Docker</span>
+                    <span class="skill-tag">AWS</span>
+                    <span class="skill-tag">CI/CD</span>
+                    <span class="skill-tag">Jest</span>
+                    <span class="skill-tag">Webpack</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Design & UX</h3>
+                <div class="skill-tags">
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">Accessibility</span>
+                    <span class="skill-tag">Wireframing</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Professional Experience</h2>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <div>
+                    <div class="item-title">Full Stack Web Developer</div>
+                    <div class="item-company">Freelance / Contract Work</div>
+                </div>
+                <div class="item-date">2019 - Present</div>
+            </div>
+            <div class="item-location">Thessaloniki, Greece</div>
+            <ul class="item-list">
+                <li>Developed and deployed 50+ web applications using React, TypeScript, and modern frameworks</li>
+                <li>Implemented full-stack solutions with Supabase, PostgreSQL, and Node.js backends</li>
+                <li>Created responsive, mobile-first designs using Tailwind CSS achieving 100% client satisfaction</li>
+                <li>Integrated third-party APIs and services including payment gateways and analytics platforms</li>
+                <li>Optimized application performance resulting in 40% faster load times and improved SEO rankings</li>
+                <li>Collaborated with clients to define requirements, provide technical consulting, and deliver solutions on time</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <div>
+                    <div class="item-title">Web Development Specialist</div>
+                    <div class="item-company">Digital Solutions Projects</div>
+                </div>
+                <div class="item-date">2018 - 2019</div>
+            </div>
+            <div class="item-location">Remote</div>
+            <ul class="item-list">
+                <li>Built custom e-commerce platforms with shopping cart functionality and secure checkout processes</li>
+                <li>Developed content management systems for blog platforms with advanced search and filtering</li>
+                <li>Implemented real-time features using WebSockets for collaborative project management tools</li>
+                <li>Maintained code quality through comprehensive testing with Jest and end-to-end testing frameworks</li>
+                <li>Mentored junior developers and conducted code reviews to ensure best practices</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Featured Projects</h2>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div class="item-title">LuxeStore E-Commerce Platform</div>
+                <div class="item-date">2024</div>
+            </div>
+            <p class="item-description">
+                Full-featured e-commerce platform with product catalog, shopping cart, and secure checkout.
+            </p>
+            <ul class="item-list">
+                <li>Technologies: React, TypeScript, Tailwind CSS, Context API, Local Storage</li>
+                <li>Implemented dynamic product filtering, multi-step checkout, and user review system</li>
+                <li>Fully responsive design optimized for mobile and desktop conversions</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div class="item-title">TaskFlow Manager</div>
+                <div class="item-date">2024</div>
+            </div>
+            <p class="item-description">
+                Full-stack project management system with real-time collaboration features.
+            </p>
+            <ul class="item-list">
+                <li>Technologies: React, TypeScript, Supabase, PostgreSQL, Row Level Security</li>
+                <li>Built complete CRUD operations with real-time database updates</li>
+                <li>Implemented secure authentication and team collaboration features</li>
+            </ul>
+        </div>
+
+        <div class="project-item">
+            <div class="item-header">
+                <div class="item-title">CreativeSpace Blog Platform</div>
+                <div class="item-date">2024</div>
+            </div>
+            <p class="item-description">
+                Content-rich blog platform with advanced search and bookmark functionality.
+            </p>
+            <ul class="item-list">
+                <li>Technologies: React, TypeScript, Tailwind CSS, Component Architecture</li>
+                <li>Developed article management system with category navigation and search</li>
+                <li>Created clean, accessible interface with newsletter integration</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Education & Certifications</h2>
+
+        <div class="education-item">
+            <div class="item-header">
+                <div>
+                    <div class="item-title">Computer Science & Web Development</div>
+                    <div class="item-company">Self-Taught & Online Courses</div>
+                </div>
+                <div class="item-date">2017 - Present</div>
+            </div>
+            <p class="item-description">
+                Continuous learning through platforms including Udemy, Coursera, and freeCodeCamp.
+                Completed specialized courses in React, TypeScript, Node.js, and cloud architecture.
+            </p>
+        </div>
+
+        <div style="margin-top: 20px;">
+            <div class="certifications">
+                <div class="cert-item">
+                    <div class="cert-name">React & TypeScript Development</div>
+                    <div class="cert-issuer">Udemy</div>
+                </div>
+                <div class="cert-item">
+                    <div class="cert-name">Full Stack Web Development</div>
+                    <div class="cert-issuer">freeCodeCamp</div>
+                </div>
+                <div class="cert-item">
+                    <div class="cert-name">Modern JavaScript Development</div>
+                    <div class="cert-issuer">Coursera</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Key Strengths</h2>
+        <ul class="item-list">
+            <li>Strong problem-solving abilities and analytical thinking</li>
+            <li>Excellent communication skills for client interaction and team collaboration</li>
+            <li>Proven ability to manage multiple projects and meet tight deadlines</li>
+            <li>Commitment to writing clean, maintainable, and well-documented code</li>
+            <li>Passionate about user experience and accessibility standards</li>
+            <li>Quick learner with ability to adapt to new technologies and frameworks</li>
+        </ul>
+    </div>
+</body>
+</html>
