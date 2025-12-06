@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gtaousanis.github.io/GTportfolio/sitemap.xml

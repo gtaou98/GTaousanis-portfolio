@@ -1,55 +1,106 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Personal Website</title>
-    <link rel="stylesheet" href="style.css" />
+
+    <title>Giorgos Taousanis - Full-Stack Web Developer | React, TypeScript, Node.js</title>
+    <meta name="description" content="Professional web developer in Thessaloniki, Greece. I build modern websites, e-commerce stores, and web applications using React, TypeScript, and Node.js. 5+ years experience, 50+ projects completed. Available for freelance work.">
+    <meta name="keywords" content="web developer, full-stack developer, React developer, TypeScript, Node.js, freelance web developer, Thessaloniki, Greece, web development, e-commerce, web applications">
+    <meta name="author" content="Giorgos Taousanis">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://precious-melba-6c1d0b.netlify.app/">
+
+    <meta property="og:title" content="Giorgos Taousanis - Full-Stack Web Developer">
+    <meta property="og:description" content="Professional web developer specializing in modern web applications. React, TypeScript, Node.js expert. Available for freelance projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://precious-melba-6c1d0b.netlify.app/">
+    <meta property="og:image" content="https://precious-melba-6c1d0b.netlify.app/giwrgos%20photo.jpeg">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Taousanis Studio">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Giorgos Taousanis - Full-Stack Web Developer">
+    <meta name="twitter:description" content="Professional web developer specializing in modern web applications. React, TypeScript, Node.js expert. Available for freelance projects.">
+    <meta name="twitter:image" content="https://precious-melba-6c1d0b.netlify.app/giwrgos%20photo.jpeg">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Giorgos Taousanis",
+      "jobTitle": "Full-Stack Web Developer",
+      "url": "https://precious-melba-6c1d0b.netlify.app/",
+      "sameAs": [
+        "https://github.com/gtaousanis",
+        "https://www.linkedin.com/in/giorgos-taousanis"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Thessaloniki",
+        "addressCountry": "Greece"
+      },
+      "email": "gtaousanis@gmail.com",
+      "knowsAbout": ["React", "TypeScript", "Node.js", "Web Development", "E-commerce", "Full-Stack Development"],
+      "description": "Professional web developer with 5+ years of experience building modern web applications",
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "University of Macedonia"
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Taousanis Studio",
+      "image": "https://precious-melba-6c1d0b.netlify.app/giwrgos%20photo.jpeg",
+      "description": "Professional web development services including website development, e-commerce stores, and custom web applications",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Thessaloniki",
+        "addressCountry": "Greece"
+      },
+      "url": "https://precious-melba-6c1d0b.netlify.app/",
+      "telephone": "+30-XXX-XXX-XXXX",
+      "email": "gtaousanis@gmail.com",
+      "priceRange": "€425 - €5100",
+      "openingHours": "Mo-Fr 09:00-18:00",
+      "areaServed": {
+        "@type": "Place",
+        "name": "Worldwide"
+      },
+      "serviceType": ["Web Development", "E-commerce Development", "Web Application Development", "Website Maintenance"],
+      "provider": {
+        "@type": "Person",
+        "name": "Giorgos Taousanis"
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Taousanis Studio",
+      "url": "https://precious-melba-6c1d0b.netlify.app/",
+      "description": "Professional web development portfolio and services",
+      "author": {
+        "@type": "Person",
+        "name": "Giorgos Taousanis"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://precious-melba-6c1d0b.netlify.app/?s={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
 </head>
-
-<body>
-
-    <!-- HERO -->
-    <section class="hero">
-        <h1>Hello, I'm Giorgos Taousanis</h1>
-        <p>Frontend Developer • Web Designer</p>
-        <a class="btn" href="#contact">Get in Touch</a>
-    </section>
-
-    <!-- ABOUT -->
-    <section class="about" id="about">
-        <h2>About Me</h2>
-        <p>
-            I’m a frontend developer who enjoys creating clean, modern and fast
-            websites. I focus on simplicity, usability and delivering websites
-            that help businesses grow.
-        </p>
-    </section>
-
-    <!-- SKILLS -->
-    <section class="skills" id="skills">
-        <h2>Skills</h2>
-        <div class="skill-list">
-            <div class="skill">HTML</div>
-            <div class="skill">CSS</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Responsive Design</div>
-            <div class="skill">UI/UX Basics</div>
-        </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="contact" id="contact">
-        <h2>Contact Me</h2>
-        <p style="max-width: 500px;">
-            If you want a website or have a project idea, feel free to contact me.
-        </p>
-        <a class="btn" href="mailto:taousanis98@email.com">Send Email</a>
-    </section>
-
-    <footer>
-        © 2025 Giorgos Taousanis — All Rights Reserved
-    </footer>
-
-</body>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
